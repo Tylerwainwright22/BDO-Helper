@@ -161,7 +161,7 @@ async def chat(request: ChatRequest):
                 final_message = None
 
                 async with client.messages.stream(
-                    model="claude-haiku-4-5",
+                    model="claude-sonnet-4-6",
                     max_tokens=4096,
                     system=SYSTEM_PROMPT,
                     messages=current_messages,
