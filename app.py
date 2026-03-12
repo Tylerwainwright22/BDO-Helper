@@ -161,11 +161,10 @@ async def chat(request: ChatRequest):
                 final_message = None
 
                 async with client.messages.stream(
-                    model="claude-opus-4-6",
-                    max_tokens=8192,
+                    model="claude-haiku-4-5",
+                    max_tokens=4096,
                     system=SYSTEM_PROMPT,
                     messages=current_messages,
-                    thinking={"type": "adaptive"},
                     tools=[
                         {"type": "web_search_20260209", "name": "web_search"},
                         {"type": "web_fetch_20260209", "name": "web_fetch"},
